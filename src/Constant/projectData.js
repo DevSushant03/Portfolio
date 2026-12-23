@@ -51,14 +51,14 @@ const project = [
     liveDemo: "https://climatora.netlify.app/",
     githubRepo: "https://github.com/DevSushant03/WeatherGlobe",
   },
-  {
-    name: "Atlas",
-    description:
-      "AroundTheMap is a React-based web application that allows users to search and explore country-specific information.",
-    technologies: ["React.js", "CSS", "Api"],
-    image: atlasImg,
-    liveDemo: "https://aroundthemap.netlify.app",
-    githubRepo: "#",
-  },
+  // {
+  //   name: "Atlas",
+  //   description:
+  //     "AroundTheMap is a React-based web application that allows users to search and explore country-specific information.",
+  //   technologies: ["React.js", "CSS", "Api"],
+  //   image: atlasImg,
+  //   liveDemo: "https://aroundthemap.netlify.app",
+  //   githubRepo: "#",
+  // },
 ];
 export default project;
